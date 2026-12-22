@@ -125,7 +125,7 @@ flowchart LR
 
 ## 🏠 Home Page
 
-![Home Page](images/01_home.png)
+<img width="1278" height="716" alt="Screenshot 2026-12-22 032104" src="https://github.com/user-attachments/assets/ba8df2ae-da88-44cc-9155-0fa99f8c8780" />
 
 The home page is the **front door** of the report. It has three buttons: **Deposits vs Targets**, **Loan Portfolio** and **Branch Performance**. A user clicks a button to open that page.
 
@@ -143,7 +143,8 @@ The home page is the **front door** of the report. It has three buttons: **Depos
 
 ## 💰 1. Deposits vs Targets
 
-<img src="images/h1.svg" width="100%" alt="Deposits vs Targets">
+<img width="1252" height="711" alt="Screenshot 2026-12-22 032644" src="https://github.com/user-attachments/assets/4c104a0c-da77-4380-92ce-2c824cd14dc5" />
+
 
 ![Deposits vs Targets Dashboard](images/02_deposits.png)
 
@@ -268,9 +269,8 @@ The home page is the **front door** of the report. It has three buttons: **Depos
 
 ## 📑 2. Loan Portfolio Breakdown
 
-<img src="images/h2.svg" width="100%" alt="Loan Portfolio">
+<img width="1273" height="711" alt="Screenshot 2026-12-22 032708" src="https://github.com/user-attachments/assets/bce91efb-c06c-4cc0-8c6c-1e3c817ce74b" />
 
-![Loan Portfolio Dashboard](images/03_loans.png)
 
 **🎯 Purpose:** Understand the size and mix of loans and the EMI collection.
 
@@ -391,9 +391,8 @@ If a manager selects **Home Loan** in the Product filter, the cards and charts s
 
 ## 🏢 3. Branch Performance
 
-<img src="images/h3.svg" width="100%" alt="Branch Performance">
+<img width="1253" height="712" alt="Screenshot 2026-12-22 032731" src="https://github.com/user-attachments/assets/2c9624b3-ea94-4165-a824-e1ad08440112" />
 
-![Branch Performance Dashboard](images/04_branch.png)
 
 **🎯 Purpose:** Compare zones, regions and cities by branches, transactions and loans.
 
@@ -504,9 +503,8 @@ If a manager selects **Home Loan** in the Product filter, the cards and charts s
 
 ## 🧹 Data Preparation (Power Query)
 
-<img src="images/h4.svg" width="100%" alt="Data behind the report">
+<img width="1920" height="1080" alt="Screenshot 2026-12-22 032905" src="https://github.com/user-attachments/assets/7d248a2e-0556-45a1-bc01-bf5e42f6b4ee" />
 
-![Power Query Editor](images/06_power_query.png)
 
 The screenshot shows the **DimDate** table. These steps are applied to it:
 
@@ -522,7 +520,8 @@ The visible columns show **100% valid, 0% error and 0% empty** in the profiled t
 
 ## 🧩 Data Model
 
-![Data Model](images/05_data_model.png)
+<img width="948" height="720" alt="Screenshot 2026-12-22 032752" src="https://github.com/user-attachments/assets/3d8d0c9a-1be9-4043-b546-173514ec4b93" />
+
 
 A **fact table** stores events. A **dimension table** describes them. This model has two fact tables sharing dimensions.
 
@@ -714,6 +713,6 @@ Deposits are at about 10% of target, while the loan book is evenly spread across
 
 ### ⭐ Thank you for visiting!
 
-**Created by:** *Your Name* • [LinkedIn](#) • [GitHub](#)
+**Created by:** *Bhavsar Sakshi* • 
 
 </div>
